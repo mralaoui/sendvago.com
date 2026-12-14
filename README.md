@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="assets/Sendvago-logo-original-transparent.png" alt="Sendvago logo" width="260">
+
 # Sendvago
 
 ### WhatsApp Business messaging and subscription management, in one workspace.
 
 Manage customers, track renewals, organize subscription records, and communicate with customers using WhatsApp Business.
 
-**[Explore Sendvago](https://sendvago.com/)** · **[Project overview](https://sendvago.com/)**
+**[Explore Sendvago](https://sendvago.com/)** · **[Seller login](https://sendvago.com/login)** · **[Feature guide](index.html#features)** · **[WhatsApp Business](https://business.whatsapp.com/)**
 
 </div>
 

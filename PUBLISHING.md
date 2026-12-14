@@ -26,3 +26,6 @@ Check mobile navigation, all outbound links, factual product details, legal clai
 ## Important
 
 Never put Supabase keys, Meta access tokens, environment files, production phone numbers, private user exports, admin paths, or unapproved partnership statements in this repository.
+
+## Branding
+Before publishing, add the approved `Sendvago-logo-original-transparent.png` to the `assets/` folder. The original file could not be copied from the Library in this session. No substitute logo was created.
