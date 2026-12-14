@@ -10,7 +10,7 @@ Use **Add file → Upload files** in the repository and upload `README.md`, `ind
 
 ## 3. Enable GitHub Pages
 
-Open **Settings → Pages → Build and deployment**. Select **Deploy from a branch**, then select the default branch (`main`) and folder **/(root)**. Save. GitHub will display the publication status and public site URL once deployment succeeds. A typical URL is `https://mralaoui.github.io/sendvago/` but **verify it in Settings → Pages** before sharing.
+Open **Settings → Pages → Build and deployment**. Select **Deploy from a branch**, then select the default branch (`main`) and folder **/(root)**. Save. GitHub will display the publication status and public site URL once deployment succeeds. A typical URL is `https://mralaoui.github.io/sendvago.com/` but **verify it in Settings → Pages** before sharing.
 
 ## 4. Verify
 
